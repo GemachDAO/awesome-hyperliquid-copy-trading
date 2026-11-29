@@ -58,6 +58,7 @@ Self-custodial apps and services to follow or mirror traders. Your keys / funds 
 | **HyperDash — Copytrade** | Web terminal | Ranks traders by a "Copy Score" and lets you mirror positions from an analytics terminal | 🟢 Live | [hyperdash.com/copytrading](https://hyperdash.com/copytrading) |
 | **pvp.trade** 🤖 | Telegram bot | Trade Hyperliquid perps/spot from a Telegram group; share, copy and counter-trade friends | 🟢 Live | [pvp.trade](https://pvp.trade/) |
 | **Hypercopy** 🔓📖 | Browser tool | "Hyper stupid" in-browser copy trader; you supply your own API key, it stops when you close the tab | 🟢 Live | [hypercopy.xyz](https://hypercopy.xyz/) |
+| **DarkTrade** 🔓 | Web app | Mimic one open trade or Copy a whale in proportion on your own Hyperliquid account; whales picked nightly by a published rule, each with a public statement page; trade-only key that can't withdraw; isolated margin, no safety stop; 0.05% builder fee per fill. Disclosure: submitted by the DarkTrade team. | 🟢 Live | [darktrade.ai](https://darktrade.ai/copy-trading) |
 
 > Building a Hyperliquid copy-trading app? Open a PR — accurate, neutral descriptions only.
 
